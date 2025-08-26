@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0c;
+  --fg: #f2f3f5;
+}
+
+html { color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); }
+a { text-decoration: underline; }
+.prose code { word-break: break-word; }
